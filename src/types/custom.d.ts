@@ -1,0 +1,6 @@
+declare module 'passport-google-oauth20';
+declare module 'passport-github2';
+declare module 'speakeasy';
+declare module 'cookie-parser';
+declare module 'cors';
+declare module 'passport';
